@@ -1,2 +1,3 @@
 Welcome to the Final_project wiki!
+
 To your right you can find the information about the motivation of my project and the field of computer science I have chosen.
